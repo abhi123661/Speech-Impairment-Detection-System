@@ -44,7 +44,7 @@ class Functions:
         - audio_file (str): Path to the audio file.
 
         Returns:
-        torch.Tensor: Matrix representation of the audio content.
+        torch.Tensor: Matrix representation of the audio content
         """
         feature_extractor = Wav2Vec2FeatureExtractor(feature_size=1, sampling_rate=16000)
         audio_input, sample_rate = torchaudio.load(audio_file)
