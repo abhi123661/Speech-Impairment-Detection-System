@@ -45,12 +45,12 @@ class Train:
         list_concatenated_vector_get = []
         labels = []
         # Process non-stuttering audio files
-        for i in range(0*int(len(audio_no_stutter)/7), 1*int(len(audio_no_stutter)/7)):
+        for i in range(0, int(len(audio_no_stutter))):
             concatenated_vector_get = Functions(audio_no_stutter[i]).get_concatenated_vector_get()
             list_concatenated_vector_get.append(concatenated_vector_get)
             labels.append(0)
         # Process stuttering audio files
-        for i in range(0*int(len(audio_stutter)/7), 1*int(len(audio_stutter)/7)):
+        for i in range(0, int(len(audio_stutter))):
             concatenated_vector_get = Functions(audio_stutter[i]).get_concatenated_vector_get()
             list_concatenated_vector_get.append(concatenated_vector_get)
             labels.append(1)
